@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Gustavo Cardoso | Portfólio</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      
+        .contact-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        .contact-button {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--secondary-neon), var(--primary-neon));
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 20px;
+            box-shadow: var(--glow);
+            transition: all 0.3s ease;
+        }
+        .contact-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px var(--primary-neon);
+        }
+        .icon-placeholder {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+   
+    <header>
+        <nav>
+           
+            <div class="logo">Gustavo Cardoso</div>
+            
+            <ul class="nav-links">
+               
+                <li><a href="sobre.html">Sobre</a></li>
+              
+                <li><a href="formacao.html">Formação</a></li>
+               
+                <li><a href="portfolio.html">Portfólio</a></li>
+                
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <main>
+      
+     <section id="contato">
+    <h1>Contato</h1>
+    <p>Preencha o formulário abaixo para entrar em contato comigo.</p>
+
+    <div class="contact-container">
+        <form id="form-contato" class="contact-form">
+
+            <div class="icon-section">
+                <i class="fas fa-user"></i>
+                <label for="nome">Nome</label>
+            </div>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+            <div class="icon-section">
+                <i class="fas fa-envelope"></i>
+                <label for="email">E-mail</label>
+            </div>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+
+            <div class="icon-section">
+                <i class="fas fa-comment"></i>
+                <label for="mensagem">Mensagem</label>
+            </div>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+
+            <button type="submit" class="contact-button"><i class="fas fa-paper-plane"></i> Enviar mensagem</button>
+
+            <p id="status-envio"></p>
+        </form>
+    </div>
+
+
+  <footer>
+    <p>&copy; 2026 Gustavo Cardoso. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/contato.js"></script>
+</body>
+</html>
